@@ -11,6 +11,7 @@ LINE = (
 
 
 def main() -> None:
+    # Grandma gets one warm line, capped at 280 characters.
     if not 1 <= len(LINE) <= 280 or not LINE.strip() or "\n" in LINE or "\r" in LINE:
         raise ValueError("entry must be one non-blank line of at most 280 characters")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
